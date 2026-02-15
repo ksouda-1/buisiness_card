@@ -1,0 +1,28 @@
+body{
+    margin: 20px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.card{
+    margin: 0 auto;
+    width: 500px;
+    padding: 20px;
+    display: flex;
+    background-color: beige;
+    border: 2px dotted greenyellow;
+    justify-content: space-around;
+    border-bottom: 8px solid rgb(90, 23, 23);
+}
+.Avatar{
+   
+    padding-right: 50px;
+    width: 150px;
+    
+}
+.discription{
+    font-weight: 200;
+    font-size: large;
+    
+}
+.centered{
+     text-align:center ;
+}
